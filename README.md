@@ -1,5 +1,5 @@
 # Dashboard 1
-## Tableau-Portfolio-Project-Airbnb-Dashboard
+## Tableau Portfolio Project Airbnb Dashboard
 
 Excel File: https://www.kaggle.com/datasets/alexanderfreberg/airbnb-listings-2016-dataset
 
